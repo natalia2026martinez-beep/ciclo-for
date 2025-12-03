@@ -1,2 +1,2 @@
-# ciclo-for
-Trabajo ciclo For
+# ejerciciofinales
+estos son los ejercicios finales de la clase de algoritmo
